@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sanat Galerisi | Admin Paneli</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <style>
+        body { background-color: #f4f7f6; }
+        .sidebar { min-height: 100vh; background: #2c3e50; color: white; }
+        .sidebar a { color: #bdc3c7; text-decoration: none; padding: 12px 20px; display: block; transition: 0.3s; }
+        .sidebar a:hover { background: #34495e; color: white; border-left: 4px solid #3498db; }
+        .sidebar a.active { background: #3498db; color: white; }
+        .content-area { padding: 30px; }
+        .navbar-admin { background: white; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-2 p-0 sidebar shadow">
+            <div class="p-4 text-center">
+                <h5 class="fw-bold">GALERİ ADMIN</h5>
+                <hr>
+            </div>
+            <a asp-controller="Admin" asp-action="Index"><i class="fas fa-paint-brush me-2"></i> Eser Yönetimi</a>
+            <a asp-controller="Admin" asp-action="Sanatcilar"><i class="fas fa-users me-2"></i> Sanatçılar</a>
+            <a asp-controller="Admin" asp-action="Kategoriler"><i class="fas fa-layer-group me-2"></i> Kategoriler</a>
+            <a asp-controller="Admin" asp-action="Sergiler"><i class="fas fa-calendar-alt me-2"></i> Sergiler</a>
+            <a asp-controller="Admin" asp-action="Egitimler"><i class="fas fa-graduation-cap me-2"></i> Eğitimler</a>
+            <hr>
+            <a asp-controller="Home" asp-action="Index" class="text-warning"><i class="fas fa-external-link-alt me-2"></i> Siteye Dön</a>
+            <a asp-controller="Account" asp-action="Logout" class="text-danger"><i class="fas fa-sign-out-alt me-2"></i> Çıkış Yap</a>
+        </div>
+
+        <div class="col-md-10 p-0">
+            <nav class="navbar navbar-admin px-4 py-3">
+                <span class="text-muted">Hoş geldin, <strong>Admin</strong></span>
+            </nav>
+            <div class="content-area">
+                @RenderBody()
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

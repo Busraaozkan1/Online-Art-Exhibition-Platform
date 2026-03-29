@@ -1,0 +1,44 @@
+@model SanatGalerisi.Models.Sanatci
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0 bg-dark text-white">
+        <div class="card-header bg-secondary">
+            <h3 class="mb-0"><i class="bi bi-person-plus me-2"></i>Yeni Sanatçı Kaydı</h3>
+        </div>
+        <div class="card-body p-4">
+            @* enctype="multipart/form-data" burada olması çok önemli, dosya yüklemeyi bu sağlar *@
+            <form asp-action="SanatciEkle" method="post" enctype="multipart/form-data">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Adı Soyadı</label>
+                        <input asp-for="Ad" class="form-control bg-light text-dark" placeholder="Örn: Leonardo da Vinci" required>
+                        <span asp-validation-for="Ad" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Branş / Tarz</label>
+                        <input asp-for="Brans" class="form-control bg-light text-dark" placeholder="Örn: Rönesans Ressamı">
+                        <span asp-validation-for="Brans" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Biyografi</label>
+                    <textarea asp-for="Biyografi" class="form-control bg-light text-dark" rows="4"></textarea>
+                    <span asp-validation-for="Biyografi" class="text-danger"></span>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Sanatçı Fotoğrafı Seç</label>
+                    @* DÜZELTME: name="fotograf" yerine name="SanatciResmi" yaptık. 
+                       Böylece Controller'daki (IFormFile SanatciResmi) parametresi ile eşleşecek. *@
+                    <input type="file" name="SanatciResmi" class="form-control bg-light text-dark" accept="image/*">
+                    <small class="text-info">Lütfen bir görsel dosyası seçiniz.</small>
+                </div>
+
+                <div class="text-end mt-4">
+                    <a asp-action="Sanatcilar" class="btn btn-outline-light me-2">İptal</a>
+                    <button type="submit" class="btn btn-success px-5">Kaydet</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

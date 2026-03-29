@@ -1,0 +1,144 @@
+@{
+    ViewData["Title"] = "Giriş Yap";
+    // URL'den gelen 'tip' bilgisini yakalıyoruz
+    var girisTipi = Context.Request.Query["tip"].ToString();
+    var isAdmin = girisTipi == "admin";
+}
+
+<div class="animated-background"></div>
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+            <div class="card shadow-sm border-0 @(isAdmin ? "border-top border-danger border-4" : "")">
+                <div class="card-body p-4 p-md-5">
+
+                    <div id="successMessage" class="alert alert-success d-none fade-in-alert" role="alert">
+                    </div>
+
+                    @* EĞER ADMİN DEĞİLSE SEKME YAPISINI GÖSTER *@
+                    @if (!isAdmin)
+                    {
+                        <ul class="nav nav-tabs nav-fill mb-4" id="loginTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login-panel" type="button" role="tab">Giriş Yap</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="register-tab" data-bs-toggle="tab" data-bs-target="#register-panel" type="button" role="tab">Üye Ol</button>
+                            </li>
+                        </ul>
+                    }
+                    else
+                    {
+                        @* ADMİN GİRİŞİNDE SADECE BAŞLIK GÖSTER *@
+                        <div class="text-center mb-4">
+                            <h3 class="text-danger fw-bold"><i class="bi bi-shield-lock me-2"></i>Yönetici Girişi</h3>
+                            <p class="text-muted small">Sadece yetkili personel erişebilir.</p>
+                        </div>
+                    }
+
+                    <div class="tab-content" id="loginTabContent">
+
+                        <div class="tab-pane fade show active" id="login-panel" role="tabpanel">
+                            @if(!isAdmin) { <h3 class="text-center mb-4">Giriş Yap</h3> }
+
+                            @* 2. ADIM: CONTROLLER'DAN GELEN KESİN HATA MESAJINI GÖSTER *@
+                            @if (TempData["HataMesaji"] != null)
+                            {
+                                <div class="alert alert-danger small py-2 mb-3">
+                                    <i class="bi bi-exclamation-triangle-fill me-2"></i> @TempData["HataMesaji"]
+                                </div>
+                            }
+
+                            @* Başarı mesajı için TempData ekledim *@
+                            @if (TempData["BasariMesaji"] != null)
+                            {
+                                <div class="alert alert-success small py-2 mb-3">
+                                    <i class="bi bi-check-circle-fill me-2"></i> @TempData["BasariMesaji"]
+                                </div>
+                            }
+                            
+                            @* Hata mesajlarını formun üstünde göstermek için bu alanı ekledim *@
+                            <div asp-validation-summary="ModelOnly" class="text-danger small mb-3"></div>
+
+                            <form asp-controller="Account" asp-action="Login" method="post" id="loginForm">
+                            
+                                @* ADMİN Mİ KULLANICI MI GİRDİ ONU KONTROL EDİYOR *@
+                                @* Burayı "girisTipi" değişkeninden alacak şekilde güncelledim *@
+                                <input type="hidden" name="tip" value="@girisTipi" /> 
+
+                                <div class="mb-3">
+                                    <label for="loginEmail" class="form-label">Email Adresi</label>
+                                    @* Admin girişinde mail adresini gizlemek için placeholder düzenlendi *@
+                                    <input type="email" class="form-control" id="loginEmail" name="email" 
+                                           placeholder="@(isAdmin ? "Kurumsal e-posta adresinizi giriniz" : "Emailinizi giriniz")" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="loginPassword" class="form-label">Şifre</label>
+                                    <input type="password" class="form-control" id="loginPassword" name="password" required>
+                                </div>
+                                <div class="mb-3 p-3 bg-light rounded border">
+                                    <label for="loginSecAnswer" class="form-label fw-bold">Güvenlik Sorusu:</label>
+                                    <span id="loginSecQuestion" class="ms-2 user-select-none"></span>
+                                    @* DÜZELTME: Bu alan bazen submit'i engellediği için required kaldırılabilir veya JS ile kontrol edilmelidir *@
+                                    <input type="text" class="form-control mt-2" id="loginSecAnswer" placeholder="Sonuç?" required>
+                                </div>
+                                <button type="submit" class="btn @(isAdmin ? "btn-danger" : "btn-primary") w-100">
+                                    @(isAdmin ? "Yönetim Paneline Bağlan" : "Giriş Yap")
+                                </button>
+                            </form>
+                            
+                            @if(isAdmin)
+                            {
+                                <div class="text-center mt-3">
+                                    <a asp-action="Login" asp-route-tip="user" class="text-decoration-none small text-muted">Müşteri girişi mi yapacaksınız?</a>
+                                </div>
+                            }
+                        </div>
+
+                        @* ÜYE OL PANELİ: SADECE ADMİN DEĞİLSE ÇALIŞIR *@
+                        @if (!isAdmin)
+                        {
+                            <div class="tab-pane fade" id="register-panel" role="tabpanel">
+                                <h3 class="text-center mb-4">Hesap Oluştur</h3>
+                                @* DÜZELTME: Formun Controller'a gitmesi için action ve method eklendi *@
+                                <form asp-controller="Account" asp-action="Register" method="post" id="registerForm">
+                                    <div class="mb-3">
+                                        <label for="regUsername" class="form-label">Kullanıcı Adı</label>
+                                        <input type="text" class="form-control" id="regUsername" name="KullaniciAdi" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="regEmail" class="form-label">Email Adresi</label>
+                                        <input type="email" class="form-control" id="regEmail" name="Email" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="regPassword" class="form-label">Şifre</label>
+                                        <input type="password" class="form-control" id="regPassword" name="Sifre" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="regPhone" class="form-label">Telefon Numarası</label>
+                                        @* DÜZELTME: Name alanı model ile uyumlu olmalı *@
+                                        <input type="text" class="form-control" id="regPhone" name="Telefon" placeholder="5xxxxxxxxx" maxlength="15">
+                                    </div>
+                                    <div class="mb-3 p-3 bg-light rounded border">
+                                        <label for="regSecAnswer" class="form-label fw-bold">Robot Kontrolü:</label>
+                                        <span id="regSecQuestion" class="ms-2 user-select-none"></span>
+                                        <input type="text" class="form-control mt-2" id="regSecAnswer" placeholder="Sonuç?" required>
+                                    </div>
+                                    <button type="submit" class="btn btn-success w-100">Üye Ol</button>
+                                </form>
+                            </div>
+                        }
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/common.js" asp-append-version="true"></script>
+    @* Sızma devam ederse aşağıdaki satırı // ile kapatabilirsin *@
+    <script src="~/js/auth.js" asp-append-version="true"></script>
+}

@@ -1,0 +1,103 @@
+@{
+    // Bu satır, bu görünümün (View) Views/Shared/_Layout.cshtml şablonunu kullanacağını belirtir.
+    // Artık Layout = null; kullanılmayacak.
+
+    // Tarayıcı sekmesinde görünecek başlığı ayarlar (_Layout.cshtml'de kullanılır)
+    ViewData["Title"] = "Bağış Yap";
+}
+
+<div class="container my-5">
+    <div class="row g-5">
+        <div class="col-lg-7">
+            <h2 class="mb-4 text-white">Sanata Destek Olun</h2>
+            <p class="lead text-white">Bağışlarınız, kültürel mirasımızı korumamıza, genç sanatçıları desteklememize ve eğitim programlarımızı sürdürmemize yardımcı oluyor.</p>
+            <form class="card shadow-sm border-0 p-4">
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Bağış Alanı Seçin:</label>
+                    <select class="form-select" id="donationArea">
+                        <option value="general">Genel Müze Fonu</option>
+                        <option value="education">Genç Sanatçı Eğitim Fonu</option>
+                        <option value="restoration">Eser Restorasyon Fonu</option>
+                        <option value="digital">Dijital Arşivleme Projesi</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Bağış Tutarı (TL):</label>
+                    <input type="number" class="form-control" placeholder="Örn: 250" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Adınız Soyadınız:</label>
+                    <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Email Adresiniz:</label>
+                    <input type="email" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Kart Numarası:</label>
+                    <input type="text" class="form-control" placeholder="0000 0000 0000 0000" required>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Son Kul. Tarihi:</label>
+                        <input type="text" class="form-control" placeholder="AA/YY" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">CVC:</label>
+                        <input type="text" class="form-control" placeholder="123" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-success btn-lg w-100">Bağışı Tamamla</button>
+            </form>
+        </div>
+
+        <div class="col-lg-5">
+            <div class="sticky-top" style="top: 100px;">
+                <div class="card bg-light border-0 p-3">
+                    <h4 class="mb-3"><i class="bi bi-info-circle-fill me-2"></i> Neden Bağış Yapmalısınız?</h4>
+                    <p>Artera Art Museum, kâr amacı gütmeyen bir kurum olarak tüm gelirini sanatı ve sanatçıyı desteklemek için kullanır.</p>
+                    <ul>
+                        <li>Yeni sergiler açmamızı sağlarsınız.</li>
+                        <li>Çocuklar için ücretsiz atölyeler düzenleriz.</li>
+                        <li>Tarihi eserleri gelecek nesillere aktarırız.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">Bağışlarınızla Neler Yaptık?</h2>
+        <div class="row g-4 text-center">
+
+            <div class="col-md-4">
+                <img src="~/images/tarih.jpg" class="img-fluid rounded shadow-sm mb-3" alt="Restorasyon">
+                <h5>Eser Koruma ve Restorasyon</h5>
+                <p>Geçen yıl 35 değerli tablo, bağışlarınız sayesinde restore edildi ve dijital arşive aktarıldı.</p>
+            </div>
+
+            <div class="col-md-4">
+                <img src="~/images/cocuk.jpeg" class="img-fluid rounded shadow-sm mb-3" alt="Atölye">
+                <h5>Ücretsiz Çocuk Atölyeleri</h5>
+                <p>Dezavantajlı bölgelerden 500'den fazla çocuğa ücretsiz resim ve heykel atölyeleri sunduk.</p>
+            </div>
+
+            <div class="col-md-4">
+                <img src="~/images/genc.png" class="img-fluid rounded shadow-sm mb-3" alt="Genç Sanatçı">
+                <h5>Genç Sanatçı Fonu</h5>
+                <p>12 genç sanatçının ilk kişisel sergilerini açmalarına ve yurt dışı eğitimlerine fon sağladık.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+@section Scripts {
+    <script src="~/js/common.js"></script>
+}

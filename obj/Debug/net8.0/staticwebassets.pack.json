@@ -1,0 +1,745 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/obj/Debug/net8.0/scopedcss/projectbundle/SanatGalerisi.bundle.scp.css",
+      "PackagePath": "staticwebassets/SanatGalerisi.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/css/site.css",
+      "PackagePath": "staticwebassets/css/site.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/css/style.css",
+      "PackagePath": "staticwebassets/css/style.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/0140665e-949b-46b9-a41a-e6ebef98b66a.jpg",
+      "PackagePath": "staticwebassets/images/0140665e-949b-46b9-a41a-e6ebef98b66a.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/02282132-151a-4edc-a748-a062f34ab93d.jpg",
+      "PackagePath": "staticwebassets/images/02282132-151a-4edc-a748-a062f34ab93d.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/041c7e22-1df7-4953-be98-132b9f8c8b56.jpg",
+      "PackagePath": "staticwebassets/images/041c7e22-1df7-4953-be98-132b9f8c8b56.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/04470d61-17d7-4452-90cd-5c1b7bde2a1e.jpg",
+      "PackagePath": "staticwebassets/images/04470d61-17d7-4452-90cd-5c1b7bde2a1e.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/05795513-3926-4c7f-987d-c8f10478a9fd.png",
+      "PackagePath": "staticwebassets/images/05795513-3926-4c7f-987d-c8f10478a9fd.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/07ddc683-c5b6-4420-99f0-7491dad72152.jpg",
+      "PackagePath": "staticwebassets/images/07ddc683-c5b6-4420-99f0-7491dad72152.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/0824bc25-2030-4044-8d58-80dd895289df.jpg",
+      "PackagePath": "staticwebassets/images/0824bc25-2030-4044-8d58-80dd895289df.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/083ef836-9734-4577-ad8f-644beed28d3e.jpg",
+      "PackagePath": "staticwebassets/images/083ef836-9734-4577-ad8f-644beed28d3e.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/1..png",
+      "PackagePath": "staticwebassets/images/1..png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/137bdeff-7516-4e34-91f3-0cac17150cfa.jpg",
+      "PackagePath": "staticwebassets/images/137bdeff-7516-4e34-91f3-0cac17150cfa.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/14fd7468-a4b7-473a-9320-2cf292755929.jpg",
+      "PackagePath": "staticwebassets/images/14fd7468-a4b7-473a-9320-2cf292755929.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/19c8c592-4c97-4fc7-ae17-b44cae322328.jpg",
+      "PackagePath": "staticwebassets/images/19c8c592-4c97-4fc7-ae17-b44cae322328.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/1f4748ea-2778-4c15-8b25-4089e5a3f1e3.jpg",
+      "PackagePath": "staticwebassets/images/1f4748ea-2778-4c15-8b25-4089e5a3f1e3.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/1f9dd946-8662-41dc-a423-e52038c03dee.jpg",
+      "PackagePath": "staticwebassets/images/1f9dd946-8662-41dc-a423-e52038c03dee.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/2..jpeg",
+      "PackagePath": "staticwebassets/images/2..jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/2042674e-553a-43ff-b1b5-48bc0a3cc95e.jpg",
+      "PackagePath": "staticwebassets/images/2042674e-553a-43ff-b1b5-48bc0a3cc95e.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/2086b1f3-6aa0-48bc-b203-93f5d54ed385.jpg",
+      "PackagePath": "staticwebassets/images/2086b1f3-6aa0-48bc-b203-93f5d54ed385.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/21611ea6-f611-441b-bd00-f508a26729dc.jpg",
+      "PackagePath": "staticwebassets/images/21611ea6-f611-441b-bd00-f508a26729dc.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/2915d93d-2eb6-43b2-a87c-6513f129b714.jpg",
+      "PackagePath": "staticwebassets/images/2915d93d-2eb6-43b2-a87c-6513f129b714.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/2f6ed4d5-9ff3-438d-bd13-e44cfa94fdc5.jpg",
+      "PackagePath": "staticwebassets/images/2f6ed4d5-9ff3-438d-bd13-e44cfa94fdc5.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/3..webp",
+      "PackagePath": "staticwebassets/images/3..webp"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/306d2495-1ca5-4e3a-baad-2e9f5f5a8d11.jpg",
+      "PackagePath": "staticwebassets/images/306d2495-1ca5-4e3a-baad-2e9f5f5a8d11.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/333e2131-1138-4e00-93fc-c4f0dca2df4a.png",
+      "PackagePath": "staticwebassets/images/333e2131-1138-4e00-93fc-c4f0dca2df4a.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/36bf795e-67f3-4683-b4c0-c0c68d552644.jpg",
+      "PackagePath": "staticwebassets/images/36bf795e-67f3-4683-b4c0-c0c68d552644.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/389c1a40-e9df-4488-8bea-e6273dfff206.jpg",
+      "PackagePath": "staticwebassets/images/389c1a40-e9df-4488-8bea-e6273dfff206.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/39ef6c58-76ed-4c94-a875-94c0492352ab.jpg",
+      "PackagePath": "staticwebassets/images/39ef6c58-76ed-4c94-a875-94c0492352ab.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/3b6e2fc6-06f8-49c7-b859-b03ee08b6a7a.jpg",
+      "PackagePath": "staticwebassets/images/3b6e2fc6-06f8-49c7-b859-b03ee08b6a7a.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/3d22b15f-0a6e-4019-9363-feff2e57db79.jpg",
+      "PackagePath": "staticwebassets/images/3d22b15f-0a6e-4019-9363-feff2e57db79.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/4..jpeg",
+      "PackagePath": "staticwebassets/images/4..jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/40ab48a3-96fe-4e45-a7a3-d5a44e696376.jpg",
+      "PackagePath": "staticwebassets/images/40ab48a3-96fe-4e45-a7a3-d5a44e696376.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/418d78c2-d308-4798-8722-35966db878bf.png",
+      "PackagePath": "staticwebassets/images/418d78c2-d308-4798-8722-35966db878bf.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/4d766f3a-59ff-423e-a81a-81ae47b336eb.jpg",
+      "PackagePath": "staticwebassets/images/4d766f3a-59ff-423e-a81a-81ae47b336eb.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/50f64138-e1cb-442e-9e6a-e18fed462ce4.jpg",
+      "PackagePath": "staticwebassets/images/50f64138-e1cb-442e-9e6a-e18fed462ce4.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/53764fb6-9f3c-4808-b362-b00129dd5d02.jpg",
+      "PackagePath": "staticwebassets/images/53764fb6-9f3c-4808-b362-b00129dd5d02.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/5fef7d69-64b0-4258-840b-a93e996a3a5f.png",
+      "PackagePath": "staticwebassets/images/5fef7d69-64b0-4258-840b-a93e996a3a5f.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/5ffa2148-f146-4f1e-9f5d-d61d0d5c6423.jpg",
+      "PackagePath": "staticwebassets/images/5ffa2148-f146-4f1e-9f5d-d61d0d5c6423.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/6..jpeg",
+      "PackagePath": "staticwebassets/images/6..jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/636da75d-4aa3-4042-903b-e3147ad5df2d.jpg",
+      "PackagePath": "staticwebassets/images/636da75d-4aa3-4042-903b-e3147ad5df2d.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/674c87e4-488b-49e7-b3e5-42c391eb3b8a.jpg",
+      "PackagePath": "staticwebassets/images/674c87e4-488b-49e7-b3e5-42c391eb3b8a.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/69a8f062-1131-4f6c-af4b-b0bc5d09e242.jpeg",
+      "PackagePath": "staticwebassets/images/69a8f062-1131-4f6c-af4b-b0bc5d09e242.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/6a3caccb-c033-43ad-b18b-bbb186e04f90.jpg",
+      "PackagePath": "staticwebassets/images/6a3caccb-c033-43ad-b18b-bbb186e04f90.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/7..webp",
+      "PackagePath": "staticwebassets/images/7..webp"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/71099110-5f29-4ef9-92fc-58ea79751977.jpg",
+      "PackagePath": "staticwebassets/images/71099110-5f29-4ef9-92fc-58ea79751977.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/71cacb0a-1501-4aa2-a7ef-218b21ae6c60.jpg",
+      "PackagePath": "staticwebassets/images/71cacb0a-1501-4aa2-a7ef-218b21ae6c60.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/74f8fc2a-ab07-4777-b3c9-52f7c26933e7.webp",
+      "PackagePath": "staticwebassets/images/74f8fc2a-ab07-4777-b3c9-52f7c26933e7.webp"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/75aa69af-54a1-4784-974a-5aab883daaf7.png",
+      "PackagePath": "staticwebassets/images/75aa69af-54a1-4784-974a-5aab883daaf7.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/765c6ce6-0848-4513-a67d-b641b226cf25.jpg",
+      "PackagePath": "staticwebassets/images/765c6ce6-0848-4513-a67d-b641b226cf25.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/7807239b-0697-4246-8829-e96c4f278421.jpg",
+      "PackagePath": "staticwebassets/images/7807239b-0697-4246-8829-e96c4f278421.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/79cd35e2-71c4-4dab-bfd1-2621ce1f27ea.jpg",
+      "PackagePath": "staticwebassets/images/79cd35e2-71c4-4dab-bfd1-2621ce1f27ea.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/7dbdcaaf-083e-454a-bbc5-c159bcf69e33.jpg",
+      "PackagePath": "staticwebassets/images/7dbdcaaf-083e-454a-bbc5-c159bcf69e33.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/8241624d-3fc6-4f34-a3a7-5a9fe8735102.jpg",
+      "PackagePath": "staticwebassets/images/8241624d-3fc6-4f34-a3a7-5a9fe8735102.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/82bc073b-53b3-441a-b1cf-2b6b697ed40b.jpg",
+      "PackagePath": "staticwebassets/images/82bc073b-53b3-441a-b1cf-2b6b697ed40b.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/84e9299b-06ab-4e23-9c8b-b0420cac3a69.png",
+      "PackagePath": "staticwebassets/images/84e9299b-06ab-4e23-9c8b-b0420cac3a69.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/8b5b8516-6028-499f-8ed4-1335672a0dc5.jpg",
+      "PackagePath": "staticwebassets/images/8b5b8516-6028-499f-8ed4-1335672a0dc5.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/8cef8010-e3be-49a7-ab7a-25d0c5ae5d8d.png",
+      "PackagePath": "staticwebassets/images/8cef8010-e3be-49a7-ab7a-25d0c5ae5d8d.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/8d1f8e3d-c609-43f3-8392-57403200a864.jpg",
+      "PackagePath": "staticwebassets/images/8d1f8e3d-c609-43f3-8392-57403200a864.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/94604e5c-1721-4a94-8eda-b25d2553cd83.jpg",
+      "PackagePath": "staticwebassets/images/94604e5c-1721-4a94-8eda-b25d2553cd83.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/97893d52-a826-4b3b-b35a-f758d6da432d.jpg",
+      "PackagePath": "staticwebassets/images/97893d52-a826-4b3b-b35a-f758d6da432d.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/983f726c-57ff-4998-8a4c-a320b8dcf6f5.jpg",
+      "PackagePath": "staticwebassets/images/983f726c-57ff-4998-8a4c-a320b8dcf6f5.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/9bb40e7e-1f50-4441-a2f1-f78c239b3625.png",
+      "PackagePath": "staticwebassets/images/9bb40e7e-1f50-4441-a2f1-f78c239b3625.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/a.jpeg",
+      "PackagePath": "staticwebassets/images/a.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/a122ca69-7785-464f-8ef6-ecf1f47378bc.jpg",
+      "PackagePath": "staticwebassets/images/a122ca69-7785-464f-8ef6-ecf1f47378bc.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/a25ada1b-25f8-4f55-a0aa-e416e6afd4b2.jpg",
+      "PackagePath": "staticwebassets/images/a25ada1b-25f8-4f55-a0aa-e416e6afd4b2.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/a726a6a5-acd9-49bd-a920-984106731985.jpg",
+      "PackagePath": "staticwebassets/images/a726a6a5-acd9-49bd-a920-984106731985.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/aa.jpeg",
+      "PackagePath": "staticwebassets/images/aa.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/ab.jpeg",
+      "PackagePath": "staticwebassets/images/ab.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/ac.jpeg",
+      "PackagePath": "staticwebassets/images/ac.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/ad.jpeg",
+      "PackagePath": "staticwebassets/images/ad.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/ad058137-1af6-4620-ac8f-24812032140c.jpeg",
+      "PackagePath": "staticwebassets/images/ad058137-1af6-4620-ac8f-24812032140c.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/ad11c211-d02a-49e7-9b12-b3f0af5ff682.png",
+      "PackagePath": "staticwebassets/images/ad11c211-d02a-49e7-9b12-b3f0af5ff682.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/adf7d761-aa53-4dc1-88ae-e59e4d8409fa.jpg",
+      "PackagePath": "staticwebassets/images/adf7d761-aa53-4dc1-88ae-e59e4d8409fa.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/af853ca9-5e8e-4fe7-872f-595eab83645c.jpg",
+      "PackagePath": "staticwebassets/images/af853ca9-5e8e-4fe7-872f-595eab83645c.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/as.jpg",
+      "PackagePath": "staticwebassets/images/as.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/b.jpeg",
+      "PackagePath": "staticwebassets/images/b.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/ba275c39-8aa7-43d0-a289-be4c3ef3b227.jpg",
+      "PackagePath": "staticwebassets/images/ba275c39-8aa7-43d0-a289-be4c3ef3b227.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/bb.jpeg",
+      "PackagePath": "staticwebassets/images/bb.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/bc109c30-5d5d-4cfa-ad3a-c40657744260.jpg",
+      "PackagePath": "staticwebassets/images/bc109c30-5d5d-4cfa-ad3a-c40657744260.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/c.jpeg",
+      "PackagePath": "staticwebassets/images/c.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/c0649788-a136-43f1-949b-9fbe35ec2386.png",
+      "PackagePath": "staticwebassets/images/c0649788-a136-43f1-949b-9fbe35ec2386.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/c0e67d99-37dc-4faa-baaa-b9c7f4d09880.jpg",
+      "PackagePath": "staticwebassets/images/c0e67d99-37dc-4faa-baaa-b9c7f4d09880.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/c0f11c36-a8e6-4f54-a571-595e4c3c38dc.jpg",
+      "PackagePath": "staticwebassets/images/c0f11c36-a8e6-4f54-a571-595e4c3c38dc.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/c3ec669d-9044-4a33-883a-200e27d9611b.jpg",
+      "PackagePath": "staticwebassets/images/c3ec669d-9044-4a33-883a-200e27d9611b.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/c5916312-dfc1-47ed-9381-85028b3deb0e.jpg",
+      "PackagePath": "staticwebassets/images/c5916312-dfc1-47ed-9381-85028b3deb0e.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/c659ecf0-5b7c-4012-91d6-4abf3644b71a.jpg",
+      "PackagePath": "staticwebassets/images/c659ecf0-5b7c-4012-91d6-4abf3644b71a.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/cd503644-0823-407e-a1bf-662784c432b0.jpg",
+      "PackagePath": "staticwebassets/images/cd503644-0823-407e-a1bf-662784c432b0.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/cd8cd658-77cf-4848-be58-99502fabb411.jpg",
+      "PackagePath": "staticwebassets/images/cd8cd658-77cf-4848-be58-99502fabb411.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/cf7473e7-06fe-4aef-aa51-a79436a2919f.jpg",
+      "PackagePath": "staticwebassets/images/cf7473e7-06fe-4aef-aa51-a79436a2919f.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/cff9b7f6-0e57-41c4-8e15-b2f1e4b5242d.jpg",
+      "PackagePath": "staticwebassets/images/cff9b7f6-0e57-41c4-8e15-b2f1e4b5242d.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/cocuk.jpeg",
+      "PackagePath": "staticwebassets/images/cocuk.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/d.jpeg",
+      "PackagePath": "staticwebassets/images/d.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/d29285d3-1afd-43cf-9d61-20cd9ee99faa.jpg",
+      "PackagePath": "staticwebassets/images/d29285d3-1afd-43cf-9d61-20cd9ee99faa.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/da97adf7-acf5-418f-99e2-3ac27611a815.png",
+      "PackagePath": "staticwebassets/images/da97adf7-acf5-418f-99e2-3ac27611a815.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/e.jpeg",
+      "PackagePath": "staticwebassets/images/e.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/e2cba579-c4e7-436f-9232-3f660868f4d3.jpg",
+      "PackagePath": "staticwebassets/images/e2cba579-c4e7-436f-9232-3f660868f4d3.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/e4038cec-549c-4f09-8a10-72c4ab2790ad.jpg",
+      "PackagePath": "staticwebassets/images/e4038cec-549c-4f09-8a10-72c4ab2790ad.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/e6374a76-f9d5-4e89-b1a9-9636edd7ee8f.jpg",
+      "PackagePath": "staticwebassets/images/e6374a76-f9d5-4e89-b1a9-9636edd7ee8f.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/f.jpeg",
+      "PackagePath": "staticwebassets/images/f.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/f0c4f44d-02f7-404f-884f-8c0f71ce7f7e.jpg",
+      "PackagePath": "staticwebassets/images/f0c4f44d-02f7-404f-884f-8c0f71ce7f7e.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/f23eff97-8ac1-4bac-a06e-12ddc8837cbd.jpg",
+      "PackagePath": "staticwebassets/images/f23eff97-8ac1-4bac-a06e-12ddc8837cbd.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/f24ad275-876d-4beb-9f5d-95ed1425277c.png",
+      "PackagePath": "staticwebassets/images/f24ad275-876d-4beb-9f5d-95ed1425277c.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/fdcbee54-3e4e-47e3-a3c5-33e0cada2c5a.jpg",
+      "PackagePath": "staticwebassets/images/fdcbee54-3e4e-47e3-a3c5-33e0cada2c5a.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/ff.jpeg",
+      "PackagePath": "staticwebassets/images/ff.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/g.jpeg",
+      "PackagePath": "staticwebassets/images/g.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/genc.png",
+      "PackagePath": "staticwebassets/images/genc.png"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/h.jpeg",
+      "PackagePath": "staticwebassets/images/h.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/p.jpeg",
+      "PackagePath": "staticwebassets/images/p.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/starry-nighttt.jpg",
+      "PackagePath": "staticwebassets/images/starry-nighttt.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/t.jpeg",
+      "PackagePath": "staticwebassets/images/t.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/tarih.jpg",
+      "PackagePath": "staticwebassets/images/tarih.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/v.jpg",
+      "PackagePath": "staticwebassets/images/v.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/x.jpg",
+      "PackagePath": "staticwebassets/images/x.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/y.jpg",
+      "PackagePath": "staticwebassets/images/y.jpg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/images/z.jpeg",
+      "PackagePath": "staticwebassets/images/z.jpeg"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/js/app.js",
+      "PackagePath": "staticwebassets/js/app.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/js/auth.js",
+      "PackagePath": "staticwebassets/js/auth.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/js/common.js",
+      "PackagePath": "staticwebassets/js/common.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/js/site.js",
+      "PackagePath": "staticwebassets/js/site.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/LICENSE",
+      "PackagePath": "staticwebassets/lib/bootstrap"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery-validation/LICENSE.md",
+      "PackagePath": "staticwebassets/lib/jquery-validation/LICENSE.md"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery-validation/dist/additional-methods.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.min.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.min.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery/dist/jquery.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery/dist/jquery.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery/dist/jquery.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.map"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery/dist/jquery.slim.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.slim.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery/dist/jquery.slim.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.slim.min.js"
+    },
+    {
+      "Id": "/Users/melikekocy/Desktop/SanatGalerisiYeni/wwwroot/lib/jquery/dist/jquery.slim.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.slim.min.map"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.SanatGalerisi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.SanatGalerisi.props",
+      "PackagePath": "build\\SanatGalerisi.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.SanatGalerisi.props",
+      "PackagePath": "buildMultiTargeting\\SanatGalerisi.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.SanatGalerisi.props",
+      "PackagePath": "buildTransitive\\SanatGalerisi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

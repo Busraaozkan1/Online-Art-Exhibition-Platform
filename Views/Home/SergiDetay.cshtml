@@ -1,0 +1,41 @@
+@model Sergi
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow border-0" style="border-radius: 20px;">
+                <div class="card-body text-center p-5">
+                    <h1 class="display-4 fw-bold text-primary">@Model.Baslik</h1>
+                    
+                    <div class="my-4">
+                        <div class="d-inline-block p-3 bg-light rounded-pill shadow-sm">
+                            <i class="bi bi-calendar3 text-danger me-2"></i>
+                            <span class="fw-bold">@Model.BaslangicTarihi.ToString("dd MMMM yyyy")</span>
+                            <span class="mx-2 text-muted">-</span>
+                            <span class="fw-bold">@Model.BitisTarihi.ToString("dd MMMM yyyy")</span>
+                        </div>
+                    </div> 
+
+@* Hata veren Aciklama satırı silindi, yerine aşağıdaki bilgiler eklendi *@
+<div class="mt-4 mb-4">
+    <h4 class="text-primary"><i class="bi bi-geo-alt"></i> Konum: @Model.Konum</h4>
+    <h3 class="text-success fw-bold">Bilet Fiyatı: @Model.BiletFiyati ₺</h3>
+</div>
+
+<div class="mt-5">
+    @* Ödeme sayfasına yönlendiren buton *@
+    <a asp-action="OdemeYap" asp-route-id="@Model.Id" class="btn btn-warning btn-lg w-100 fw-bold shadow">
+        <i class="bi bi-credit-card"></i> Bilet Al ve Ödemeye Geç
+    </a>
+</div>
+
+                    <a href="/Home/Tickets?sergiId=@Model.Id" class="btn btn-success btn-lg px-5 shadow-sm" style="border-radius: 50px;">
+                        <i class="bi bi-ticket-perforated me-2"></i>Hemen Bilet Al
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">

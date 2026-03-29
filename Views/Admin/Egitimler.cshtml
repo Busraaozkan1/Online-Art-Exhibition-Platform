@@ -1,0 +1,74 @@
+@model IEnumerable<SanatGalerisi.Models.Egitim>
+@* Session kontrolü için IHttpContextAccessor'ı dahil ediyoruz *@
+@inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor
+
+<div class="container mt-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold text-dark">Sanat Eğitimleri ve Atölyeler</h1>
+        <p class="lead text-muted">Geleceğin sanatçıları için profesyonel eğitim programlarımız.</p>
+        
+        @* ADMİN GİRİŞİ YAPILMIŞSA YENİ EKLEME BUTONUNU GÖSTER *@
+        @if (HttpContextAccessor.HttpContext?.Session.GetString("KullaniciRol") == "Admin")
+        {
+            <div class="mt-3">
+                <a asp-controller="Admin" asp-action="EgitimEkle" class="btn btn-success shadow-sm rounded-pill px-4">
+                    <i class="bi bi-plus-circle me-2"></i>Yeni Eğitim Ekle
+                </a>
+            </div>
+        }
+    </div>
+
+    <div class="row">
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var egitim in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm border-0" style="border-radius: 15px; overflow: hidden;">
+                        <img src="/images/@egitim.Resim" class="card-img-top" style="height: 220px; object-fit: cover;" onerror="this.src='https://via.placeholder.com/400x220?text=Sanat+Eğitimi'">
+                        
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold text-center mb-3">@egitim.Baslik</h5>
+                            
+                            <div class="mb-3 small">
+                                <p class="mb-1"><i class="bi bi-person-circle text-primary me-2"></i><strong>Eğitmen:</strong> @egitim.Egitmen</p>
+                                <p class="mb-1"><i class="bi bi-calendar-event text-primary me-2"></i><strong>Tarih:</strong> @egitim.Tarih.ToString("dd.MM.yyyy")</p>
+                                <p class="mb-1"><i class="bi bi-book text-primary me-2"></i><strong>Bilgi:</strong> @egitim.Aciklama</p>
+                            </div>
+
+                            <div class="mt-auto">
+                                @* Bu buton Google Form'a yönlendirir *@
+                                <a href="https://docs.google.com/forms/d/e/1FAIpQLScGlox9hfPcp_wngIToXKwdHYPGXxnCpBLs_SitLmXOpzPF5A/viewform?usp=header" 
+                                   target="_blank" 
+                                   class="btn btn-primary w-100 fw-bold rounded-pill py-2">
+                                    Kayıt Ol (Başvuru Formu)
+                                </a>
+
+                                @* ADMİN PANELİ BUTONLARI - Sadece Yönetici Girişinde Görünür *@
+                                @if (HttpContextAccessor.HttpContext?.Session.GetString("KullaniciRol") == "Admin")
+                                {
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a asp-controller="Admin" asp-action="EgitimDuzenle" asp-route-id="@egitim.Id" class="btn btn-outline-warning w-50 btn-sm rounded-pill">
+                                            <i class="bi bi-pencil me-1"></i>Düzenle
+                                        </a>
+                                        <form asp-controller="Admin" asp-action="EgitimSil" asp-route-id="@egitim.Id" method="post" class="w-50" onsubmit="return confirm('Bu eğitimi silmek istediğine emin misin?')">
+                                            <button type="submit" class="btn btn-outline-danger w-100 btn-sm rounded-pill">
+                                                <i class="bi bi-trash me-1"></i>Sil
+                                            </button>
+                                        </form>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12 text-center py-5">
+                <div class="alert alert-info shadow-sm">Henüz yayında bir eğitim bulunmuyor.</div>
+            </div>
+        }
+    </div>
+</div>

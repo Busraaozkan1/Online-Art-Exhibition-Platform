@@ -1,0 +1,204 @@
+:root{
+  --accent:#d4af37; 
+  --muted:#6b4c3b; 
+  --card-bg:#fdf6f0;
+  --bg-blue:#06214B;
+}
+*{ box-sizing:border-box; }
+body{
+  font-family:Inter,Arial,Helvetica,sans-serif;
+  background:var(--bg-blue);
+  color:#333;
+  margin:0;
+  -webkit-font-smoothing:antialiased;
+  /* ❗ GÜNCELLEME: Animasyonun tam ekran görünmesi için eklendi */
+}
+a{ text-decoration:none; }
+.accent-ico{ color:var(--accent); font-size:1.6rem; }
+
+/* Hero Section */
+#hero{ 
+  background: linear-gradient(135deg, #39291E 0%, #45362B 25%, #56483D 50%, #6C6056 75%, #837A72 100%);
+  padding:60px 0;
+}
+.hero-title-bg h1 {
+  color: var(--bg-blue);
+  margin: 0;
+}
+#hero .hero-img{ 
+  height:300px; 
+  object-fit:cover; 
+  border-radius:6px; 
+  border:4px solid var(--accent);
+}
+
+/* Buton Stilleri */
+.btn-outline-light.custom-gold {
+  background-color: var(--accent) !important;
+  color: var(--bg-blue) !important;
+  border-color: var(--accent) !important;
+}
+.btn-outline-light.custom-gold:hover {
+  background-color: #b8941f !important;
+  color: var(--bg-blue) !important;
+  border-color: #b8941f !important;
+}
+
+/* Cards */
+.card-elev{ 
+  border:5px solid var(--accent) !important;
+  border-radius:10px; 
+  overflow:hidden; 
+  background:var(--card-bg); 
+  transition:transform .22s ease, box-shadow .22s ease; 
+}
+.card-elev:hover{ 
+  transform:translateY(-6px); 
+  box-shadow:0 20px 40px rgba(212, 175, 55, 0.3);
+}
+.card-img-top{ 
+  height:220px; 
+  object-fit:cover; 
+  display:block; 
+  width:100%; 
+  border-bottom:3px solid var(--accent);
+}
+.img-wrap{ 
+  height:220px; 
+  overflow:hidden; 
+  display:block; 
+  background:linear-gradient(180deg, rgba(212, 175, 55, 0.05), rgba(212, 175, 55, 0.02)); 
+}
+.hover-zoom img{ transition:transform .5s ease; }
+.hover-zoom:hover img{ transform:scale(1.04); }
+.text-truncate{ display:block; max-height:3.6em; overflow:hidden; }
+
+/* Sections Background */
+#gallery, #collections, #artists, #exhibitions {
+  background: var(--bg-blue);
+  color: white;
+  padding:50px 0;
+}
+#gallery h2, #collections h2, #artists h2, #exhibitions h2 {
+  color: white;
+  margin-bottom:30px;
+}
+
+/* Footer */
+footer {
+  background:#222 !important;
+  color:white;
+  padding:20px 0;
+}
+.footer-note{ font-size:.9rem; color:var(--muted); }
+
+/* Forms */
+.form-container {
+  max-width:400px;
+  margin:50px auto;
+  padding:30px;
+  background: var(--card-bg);
+  border-radius:10px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+.form-container h2 {
+  color: var(--bg-blue);
+  margin-bottom:20px;
+  text-align:center;
+}
+.form-container label {
+  display:block;
+  margin:10px 0 5px;
+  font-weight:600;
+}
+.form-container input {
+  width:100%;
+  padding:10px;
+  margin-bottom:15px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+.form-container button {
+  width:100%;
+  padding:10px;
+  border:none;
+  background: var(--accent);
+  color: var(--bg-blue);
+  font-weight:600;
+  border-radius:6px;
+  cursor:pointer;
+  transition:background .3s;
+}
+.form-container button:hover{
+  background:#b8941f;
+}
+
+/* Tables */
+.table thead th{ border-top:0; color:var(--accent); font-weight:600; }
+.bg-info.bg-opacity-10{ background-color:rgba(212,175,55,0.08)!important; }
+.btn-link{ color:var(--accent); text-decoration:underline; }
+
+/* Responsive */
+@media (max-width:576px){
+  .card-img-top{ height:160px; }
+  .img-wrap{ height:160px; }
+}
+html { scroll-behavior: smooth; }
+
+
+/* 🌟 --- LOGIN SAYFASI ARKA PLAN ANİMASYON KODU (YENİ) --- 🌟 */
+
+/* Animasyonlu Arka Plan Kapsayıcısı */
+.animated-background {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Formların arkasında kalır */
+    
+    /* Resim Yolu: Resminiz style.css ile aynı klasörde olmalı */
+    background-image: url('starry-nighttt.jpg'); 
+    background-size: 100%; 
+    background-position: 0% 0%; 
+    opacity: 0.3; 
+    
+    /* Animasyonu uygula */
+    animation: backgroundPan 30s linear infinite alternate; 
+}
+
+/* Kaydırma Animasyonu Tanımı */
+@keyframes backgroundPan {
+    0% {
+        background-position: 0% 0%; /* Sol üstten başla */
+    }
+    100% {
+        background-position: 100% 100%; /* Sağ alta doğru kaydır */
+    }
+}
+
+
+/* --- SERGİLER BÖLÜMÜ ÖZEL STİLLERİ --- */
+
+/* 1. Başlık Rengi (Sergiler Takvimi) */
+#exhibitions h2 {
+  color: #06214B;
+}
+
+/* 2. Güncel Sergi Kutusu (Mavi Arka Plan) */
+.custom-info-box {
+  background-color: #06214B; /* Koyu Lacivert */
+  color: #ffffff          /* Yazılar Beyaz */
+}
+
+/* Kutunun içindeki başlıkların da beyaz olması için */
+.custom-info-box h5, 
+.custom-info-box p, 
+.custom-info-box strong {
+  color: #ffffff !important;
+}
+
+/* --- EĞİTİM SAYFASI BAŞLIĞI --- */
+.page-title {
+  color: #ffffff /* Beyaz Renk */
+}

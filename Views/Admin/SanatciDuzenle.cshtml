@@ -1,0 +1,44 @@
+@model SanatGalerisi.Models.Sanatci
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0 bg-dark text-white">
+        <div class="card-header bg-warning text-dark">
+            <h3 class="mb-0"><i class="bi bi-pencil-square me-2"></i>Sanatçı Düzenle</h3>
+        </div>
+        <div class="card-body p-4">
+            <form asp-action="SanatciDuzenle" method="post">
+                @* Gizli Id alanı: Veritabanında doğru sanatçıyı bulmak için şart *@
+                <input type="hidden" asp-for="Id" />
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Adı Soyadı</label>
+                        @* DÜZELTME: AdSoyad -> Ad *@
+                        <input asp-for="Ad" class="form-control bg-light text-dark" placeholder="Örn: Leonardo da Vinci" required>
+                        <span asp-validation-for="Ad" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Branş / Tarz</label>
+                        <input asp-for="Brans" class="form-control bg-light text-dark" placeholder="Örn: Rönesans Ressamı">
+                        <span asp-validation-for="Brans" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Biyografi</label>
+                    <textarea asp-for="Biyografi" class="form-control bg-light text-dark" rows="4"></textarea>
+                    <span asp-validation-for="Biyografi" class="text-danger"></span>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Fotoğraf Dosya Adı</label>
+                    @* DÜZELTME: FotografUrl -> Resim *@
+                    <input asp-for="Resim" class="form-control bg-light text-dark" placeholder="Örn: leonardo.jpg">
+                    <span asp-validation-for="Resim" class="text-danger"></span>
+                </div>
+                <div class="text-end mt-4">
+                    <a asp-action="Sanatcilar" class="btn btn-outline-light me-2">İptal</a>
+                    <button type="submit" class="btn btn-warning px-5 text-dark fw-bold">Güncellemeyi Kaydet</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

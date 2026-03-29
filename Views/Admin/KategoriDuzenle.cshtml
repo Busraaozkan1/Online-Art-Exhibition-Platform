@@ -1,0 +1,25 @@
+@model SanatGalerisi.Models.Kategori
+@{ Layout = "_AdminLayout"; }
+
+<div class="container mt-4">
+    <h3>Kategori Düzenle</h3>
+    <form asp-action="KategoriDuzenle" method="post" enctype="multipart/form-data">
+        <input type="hidden" asp-for="Id" />
+        <input type="hidden" asp-for="Resim" />
+        
+        <div class="mb-3">
+            <label class="form-label">Kategori Adı</label>
+            <input asp-for="Ad" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Açıklama</label>
+            <textarea asp-for="Aciklama" class="form-control"></textarea>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Kategori Resmi (Değiştirmek istemiyorsanız boş bırakın)</label>
+            <input type="file" name="KategoriResmi" class="form-control" />
+        </div>
+        <button type="submit" class="btn btn-primary">Güncelle</button>
+        <a asp-action="Kategoriler" class="btn btn-secondary">İptal</a>
+    </form>
+</div>

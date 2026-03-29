@@ -1,0 +1,417 @@
+/* =================================================================
+    1. GENEL AYARLAR VE DEĞİŞKENLER
+   ================================================================= */
+:root {
+    --accent: #d4af37; /* Altın Rengi */
+    --muted: #6b4c3b;
+    --card-bg: #fdf6f0; /* Açık Kremsi Kart Arka Planı */
+    --bg-blue: #06214B; /* Koyu Lacivert Arka Plan */
+}
+
+/* Tüm elemanlarda kutu modelini düzeltir (Kaymayı önler) */
+* { 
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Inter, Arial, Helvetica, sans-serif;
+    background: var(--bg-blue);
+    color: #333;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    /* KRİTİK DÜZELTME: Yatay kaymayı engeller */
+    overflow-x: hidden; 
+}
+
+a { 
+    text-decoration: none; 
+}
+
+.accent-ico { 
+    color: var(--accent); 
+    font-size: 1.6rem; 
+}
+
+/* =================================================================
+    2. BÖLÜM VE BAŞLIK STİLLERİ
+   ================================================================= */
+#gallery, #collections, #artists, #exhibitions {
+    /* Sergiler bölümü hariç hepsi koyu arka plan */
+    background: var(--bg-blue); 
+    color: white;
+    padding: 50px 0;
+}
+
+/* Sergiler Bölümünün Beyaz Arka Planı */
+#exhibitions {
+    background-color: white !important; /* Ekran görüntüsüne göre beyaz arka plan */
+    color: #333;
+}
+
+/* Başlıkların Rengi */
+#gallery h2, #collections h2, #artists h2, .page-title {
+    color: white; /* Koyu bölümlerde beyaz */
+    margin-bottom: 30px;
+}
+
+/* Sergiler Bölümü Başlığı (Beyaz Arka Plan Üzerinde) */
+#exhibitions h2 {
+    color: var(--bg-blue); /* Koyu arka plan rengi */
+}
+
+/* =================================================================
+    3. BUTON STİLLERİ
+   ================================================================= */
+.btn-outline-light.custom-gold {
+    background-color: var(--accent) !important;
+    color: var(--bg-blue) !important;
+    border-color: var(--accent) !important;
+}
+
+.btn-outline-light.custom-gold:hover {
+    background-color: #b8941f !important;
+    color: var(--bg-blue) !important;
+    border-color: #b8941f !important;
+}
+
+.btn-link { 
+    color: var(--accent); 
+    text-decoration: underline; 
+}
+
+/* GÜNCELLENEN: Bize Ulaşın Buton Özel Stili (Dikdörtgen ve İkonlarla Uyumlu) */
+.btn-ulasin-form {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-blue); /* Lacivert arka plan */
+    color: white !important;
+    padding: 0 15px;
+    height: 31px;              /* Sosyal medya ikonlarıyla tam aynı yükseklik */
+    font-size: 0.85rem;        /* Küçük ve şık yazı */
+    font-weight: 500;
+    border-radius: 4px;        /* Tam dikdörtgen yapı */
+    transition: all 0.3s ease; /* Hover geçiş yumuşaklığı */
+    border: none;              /* Kenarlığı kaldırarak daha temiz görünüm sağladık */
+    cursor: pointer;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.btn-ulasin-form:hover {
+    background-color: var(--accent); /* Üzerine gelince altın rengi */
+    color: var(--bg-blue) !important; /* Yazı lacivert olsun */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-1px);
+}
+
+/* =================================================================
+    4. KART VE KOLEKSİYON STİLLERİ (GÜNCELLENDİ)
+   ================================================================= */
+.card-elev {
+    /* ÇİZDİĞİN GİBİ TÜM KARTI SARAN SARI ÇERÇEVE */
+    border: 6px solid #efbf04 !important; /* Parlak Altın Sarısı */
+    border-radius: 8px;
+    background: #ffffff;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    /* TÜM KARTIN BÜYÜMESİ İÇİN GEÇİŞ EFEKTİ */
+    transition: transform 0.7s ease-in-out, box-shadow 0.7s ease;
+}
+
+/* TÜM ESERİN ÜZERİNE GELİNCE HAFİFTEN BÜYÜMESİ */
+.card-elev:hover {
+    transform: scale(1.10); /* Kartın tamamı %8 büyür */
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.4); /* Sarı gölge ekler */
+    z-index: 10; /* Büyüdüğünde diğerlerinin üstünde görünür */
+}
+
+.card-img-top {
+    /* DİKEY UZUNLUK İYİ DEDİĞİN İÇİN SABİT TUTTUK */
+    height: 250px !important; 
+    object-fit: cover !important; 
+    display: block;
+    width: 100%;
+    /* Resmin altındaki ayırıcı çizgi opsiyoneldir, çiziminde yoksa silebilirsin */
+    border-bottom: 2px solid #FFD700;
+}
+
+.card-body {
+    padding: 10px !important;
+    text-align: center;
+}
+
+/* =================================================================
+    5. SANATÇILAR BÖLÜMÜ DÜZELTMELERİ (GÜNCELLENDİ)
+   ================================================================= */
+/* =================================================================
+    5. SANATÇILAR BÖLÜMÜ (ANA SAYFA AKORDİYON TASARIMI)
+   ================================================================= */
+
+.artists-wrapper {
+    display: flex;
+    width: 100%;
+    height: 500px;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.artist-card {
+    position: relative;
+    flex: 1;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+    border: 2px solid var(--accent);
+    /* Pürüzsüz geçiş için cubic-bezier kullanımı harika bir tercih */
+    transition: all 0.7s cubic-bezier(0.25, 0.4, 0.45, 1);
+}
+
+.artist-card:hover {
+    flex: 5; /* Genişleme oranı */
+}
+
+.artist-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.artist-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 20px;
+    background: linear-gradient(transparent, rgba(6, 33, 75, 0.95)); 
+    color: white;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.5s ease 0.2s;
+}
+
+.artist-card:hover .artist-overlay {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.artist-overlay h4 { 
+    margin-bottom: 5px; 
+    color: var(--accent);
+    font-weight: bold; 
+}
+
+.artist-overlay span { 
+    font-size: 0.9rem; 
+    display: block; 
+    margin-bottom: 10px; 
+    font-style: italic;
+    color: #eee;
+}
+
+.artist-overlay p { 
+    font-size: 0.85rem; 
+    line-height: 1.5; 
+    margin: 0;
+    
+    /* KRİTİK DÜZELTME: VS Code uyarısını gideren ve metni sınırlayan kısım */
+    display: -webkit-box;
+    -webkit-line-clamp: 3; /* Webkit tabanlı tarayıcılar (Chrome, Safari) */
+    line-clamp: 3;         /* Standart özellik (Uyarıyı burası giderir) */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* =================================================================
+    6. SERGİLER BÖLÜMÜ DÜZELTMELERİ (GÜNCELLENDİ)
+   ================================================================= */
+.table thead th { 
+    border-top: 0; 
+    color: var(--accent); 
+    font-weight: 600; 
+}
+
+/* Güncel Sergi Kutusu */
+.custom-info-box {
+    background-color: var(--bg-blue); 
+    color: #ffffff;
+}
+
+.custom-info-box h5, 
+.custom-info-box p, 
+.custom-info-box strong {
+    color: #ffffff !important;
+}
+
+/* KRİTİK DÜZELTME: Tablo Stili */
+.sergiler-tablosu {
+    width: 100%;
+    table-layout: fixed; /* Sütun genişliklerinin sabit kalmasını sağlar */
+}
+
+/* KRİTİK DÜZELTME: İşlem Sütununa Sabit Genişlik Verme */
+.sergiler-tablosu th:nth-child(4),
+.sergiler-tablosu td:nth-child(4) {
+    width: 180px; /* Butonların sığması için daha fazla alan */
+    min-width: 180px;
+}
+
+
+/* İşlem sütunundaki butonların yan yana dizilmesi için */
+.islem-butonlari {
+    display: flex; 
+    gap: 5px; 
+    flex-wrap: wrap; /* Butonlar sığmazsa alt satıra geçsin */
+    justify-content: flex-start;
+}
+
+/* Tablodaki tüm butonların boyutunu küçültün */
+.sergiler-tablosu .btn {
+    padding: 4px 8px; 
+    font-size: 0.85rem;
+    white-space: nowrap; /* Metnin tek satırda kalmasını sağlar */
+}
+
+/* =================================================================
+    7. DİĞER BÖLÜMLER (Hero, Footer, Forms)
+   ================================================================= */
+/* Hero Section */
+#hero {
+    background: linear-gradient(135deg, #39291E 0%, #45362B 25%, #56483D 50%, #6C6056 75%, #837A72 100%);
+    padding: 60px 0;
+}
+
+.hero-title-bg h1 {
+    color: var(--bg-blue);
+    margin: 0;
+}
+
+#hero .hero-img {
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 4px solid var(--accent);
+}
+
+/* Footer */
+footer {
+    background: #222 !important;
+    color: white;
+    padding: 20px 0;
+}
+
+.footer-note { 
+    font-size: .9rem; 
+    color: var(--muted); 
+}
+
+/* Forms */
+.form-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.form-container h2 {
+    color: var(--bg-blue);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-container label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: var(--accent);
+    color: var(--bg-blue);
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background .3s;
+}
+
+.form-container button:hover {
+    background: #b8941f;
+}
+
+/* Tablo genel stili */
+.bg-info.bg-opacity-10 { 
+    background-color: rgba(212,175,55,0.08)!important; 
+}
+
+
+/* =================================================================
+    8. RESPONSIVE DÜZELTMELER
+   ================================================================= */
+html { 
+    scroll-behavior: smooth; 
+}
+
+@media (max-width: 992px) {
+    /* Eser Koleksiyonu: Tablet ve orta ekranlarda 2 sütun */
+    .eser-koleksiyonu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .card-img-top { 
+        height: 160px; 
+    }
+    
+    .img-wrap { 
+        height: 160px; 
+    }
+    
+    /* Eser Koleksiyonu: Telefon ekranlarında tek sütun */
+    .eser-koleksiyonu-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================================================
+    9. ANİMASYONLU ARKA PLAN (LOGIN SAYFASI)
+   ================================================================= */
+.animated-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; 
+    background-image: url('starry-nighttt.jpg'); 
+    background-size: 100%;
+    background-position: 0% 0%;
+    opacity: 0.3;
+    animation: backgroundPan 30s linear infinite alternate;
+}
+
+@keyframes backgroundPan {
+    0% {
+        background-position: 0% 0%;
+    }
+    100% {
+        background-position: 100% 100%;
+    }
+}

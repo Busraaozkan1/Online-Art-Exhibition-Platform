@@ -1,0 +1,62 @@
+@model SanatGalerisi.Models.ContactMessage
+
+<div class="container mt-5 mb-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 border p-4 shadow-sm rounded bg-white">
+            <h2 class="text-center mb-4" style="color: #06214B;">Bize Ulaşın</h2>
+            <p class="text-muted text-center">Dilek, şikayet ve önerilerinizi aşağıdaki form aracılığıyla bize iletebilirsiniz.</p>
+            <hr />
+
+            @* Başarı Mesajı Gösterimi *@
+            @if (TempData["SuccessMessage"] != null)
+            {
+                <div class="alert alert-success mt-3">
+                    @TempData["SuccessMessage"]
+                </div>
+            }
+
+            <form asp-action="BizeUlasin" method="post" class="mt-4">
+                <div class="mb-3">
+                    <label asp-for="FullName" class="form-label fw-bold">Ad Soyad</label>
+                    <input asp-for="FullName" class="form-control" placeholder="Adınızı ve soyadınızı yazınız" />
+                    <span asp-validation-for="FullName" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Email" class="form-label fw-bold">E-posta Adresi</label>
+                    <input asp-for="Email" class="form-control" placeholder="Örn: ad@mail.com" />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Subject" class="form-label fw-bold">Konu</label>
+                    <select asp-for="Subject" class="form-select">
+                        <option value="">Lütfen seçiniz...</option>
+                        <option value="Dilek">Dilek</option>
+                        <option value="Şikayet">Şikayet</option>
+                        <option value="Öneri">Öneri</option>
+                        <option value="Diğer">Diğer</option>
+                    </select>
+                    <span asp-validation-for="Subject" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Message" class="form-label fw-bold">Mesajınız</label>
+                    <textarea asp-for="Message" class="form-control" rows="5" placeholder="Mesajınızı buraya detaylıca yazabilirsiniz..."></textarea>
+                    <span asp-validation-for="Message" class="text-danger"></span>
+                </div>
+
+                <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-primary shadow-sm" style="background-color: #06214B; border: none;">
+                        Mesajı Gönder
+                    </button>
+                    <a asp-action="Index" class="btn btn-link text-muted">Vazgeç ve Geri Dön</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

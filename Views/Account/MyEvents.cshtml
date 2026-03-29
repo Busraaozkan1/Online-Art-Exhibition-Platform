@@ -1,0 +1,87 @@
+@{
+    ViewData["Title"] = "Eğitimlerim ve Biletlerim";
+    var biletler = ViewBag.Biletler as List<SanatGalerisi.Models.Bilet>;
+    var egitimler = ViewBag.Egitimler as List<SanatGalerisi.Models.EgitimKayit>;
+}
+
+<div class="container mt-5 pt-4">
+    <div class="row mb-4">
+        <div class="col-12 text-center">
+            @* DÜZELTME: Başlık rengini text-white, alt çizgiyi border-warning yaparak görünürlüğü artırdık *@
+            <h2 class="fw-bold text-white border-bottom border-warning d-inline-block pb-2">Etkinliklerim & Biletlerim</h2>
+            <p class="text-white-50">Satın aldığınız biletleri ve kayıt olduğunuz eğitimleri buradan takip edebilirsiniz.</p>
+        </div>
+    </div>
+
+    <div class="row">
+        @* --- BİLETLER BÖLÜMÜ --- *@
+        <div class="col-lg-6 mb-5">
+            <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-warning bg-opacity-10 border-0 py-3">
+                    <h4 class="mb-0 fw-bold text-dark"><i class="bi bi-ticket-perforated me-2 text-warning"></i>Sergi Biletlerim</h4>
+                </div>
+                <div class="card-body p-4">
+                    @if (biletler != null && biletler.Any())
+                    {
+                        @foreach (var bilet in biletler)
+                        {
+                            <div class="d-flex align-items-center p-3 mb-3 bg-light rounded-3 border-start border-warning border-4 shadow-sm">
+                                <div class="flex-shrink-0 bg-white rounded-circle p-3 shadow-sm text-warning">
+                                    <i class="bi bi-qr-code fs-3"></i>
+                                </div>
+                                <div class="ms-4 flex-grow-1">
+                                    <h5 class="mb-1 fw-bold text-dark">@(bilet.Sergi?.Baslik ?? "Sergi Adı")</h5>
+                                    <p class="mb-0 small text-muted"><i class="bi bi-calendar-check me-1"></i> Alım Tarihi: @bilet.AlimTarihi.ToString("dd.MM.yyyy HH:mm")</p>
+                                    <p class="mb-0 small text-muted"><i class="bi bi-envelope me-1"></i> Gönderilen E-posta: @bilet.Email</p>
+                                </div>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div class="text-center py-4">
+                            <i class="bi bi-inbox text-muted display-4"></i>
+                            <p class="text-muted mt-2">Henüz alınmış bir biletiniz bulunmuyor.</p>
+                            <a asp-controller="Home" asp-action="Tickets" class="btn btn-sm btn-outline-warning rounded-pill">Bilet Satın Al</a>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        @* --- EĞİTİMLER BÖLÜMÜ --- *@
+        <div class="col-lg-6 mb-5">
+            <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-primary bg-opacity-10 border-0 py-3">
+                    <h4 class="mb-0 fw-bold text-dark"><i class="bi bi-mortarboard me-2 text-primary"></i>Kayıtlı Eğitimlerim</h4>
+                </div>
+                <div class="card-body p-4">
+                    @if (egitimler != null && egitimler.Any())
+                    {
+                        @foreach (var ek in egitimler)
+                        {
+                            <div class="d-flex align-items-center p-3 mb-3 bg-light rounded-3 border-start border-primary border-4 shadow-sm">
+                                <div class="flex-shrink-0 bg-white rounded-circle p-3 shadow-sm text-primary">
+                                    <i class="bi bi-brush fs-3"></i>
+                                </div>
+                                <div class="ms-4 flex-grow-1">
+                                    <h5 class="mb-1 fw-bold text-dark">@(ek.Egitim?.Baslik ?? "Eğitim Adı")</h5>
+                                    <p class="mb-0 small text-muted"><i class="bi bi-person me-1"></i> Eğitmen: @(ek.Egitim?.Egitmen ?? "Belirtilmedi")</p>
+                                    <p class="mb-0 small text-muted"><i class="bi bi-clock-history me-1"></i> Kayıt: @ek.KayitTarihi.ToString("dd.MM.yyyy")</p>
+                                </div>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div class="text-center py-4">
+                            <i class="bi bi-mortarboard text-muted display-4"></i>
+                            <p class="text-muted mt-2">Henüz bir eğitime kayıt olmadınız.</p>
+                            <a asp-controller="Home" asp-action="Education" class="btn btn-sm btn-outline-primary rounded-pill">Eğitimleri İncele</a>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,58 @@
+@model SanatGalerisi.Models.Eser
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-success text-white">
+                    <h4 class="mb-0">Yeni Eser Ekle</h4>
+                </div>
+                <div class="card-body">
+                    @* Form yapısı: enctype eklendi, yapı korunuyor *@
+                    <form asp-controller="Admin" asp-action="Create" method="post" enctype="multipart/form-data">
+                        @Html.AntiForgeryToken()
+
+                        <div asp-validation-summary="All" class="text-danger"></div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Eser Adı</label>
+                            <input asp-for="Ad" class="form-control" placeholder="Örn: Mona Lisa" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Sanatçı</label>
+                            <input asp-for="Sanatci" class="form-control" placeholder="Örn: Leonardo da Vinci" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Kategori Seçin</label>
+                            @* Hata önleme: ViewBag.Kategoriler boşsa boş bir liste oluşturur *@
+                            <select asp-for="KategoriId" class="form-control" 
+                                    asp-items="@(ViewBag.Kategoriler != null ? new SelectList(ViewBag.Kategoriler, "Id", "Ad") : new SelectList(Enumerable.Empty<SelectListItem>()))" required>
+                                <option value="">-- Kategori Seçiniz --</option>
+                            </select>
+                            <span asp-validation-for="KategoriId" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Yapım Yılı</label>
+                            <input asp-for="YapimYili" type="number" class="form-control" placeholder="Örn: 1503" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Eser Görselini Seçin</label>
+                            @* Dosya seçme alanı: Yapı aynı bırakıldı *@
+                            <input type="file" name="ResimDosyasi" id="ResimDosyasi" class="form-control" accept="image/*" required />
+                            <small class="text-muted">Lütfen bir görsel dosyası (jpg, png vb.) seçin.</small>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-success">Eseri ve Görseli Kaydet</button>
+                            <a asp-action="Index" class="btn btn-outline-secondary">Vazgeç</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

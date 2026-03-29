@@ -1,0 +1,207 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>@ViewData["Title"] - Artera Art Museum</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/site.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <style>
+        body.dark-mode { background-color: #121212 !important; color: #f8f9fa !important; }
+        .dark-mode .card { background-color: #1e1e1e !important; color: white !important; border-color: #333 !important; }
+        .dark-mode .dropdown-menu { background-color: #2b2b2b !important; border-color: #444 !important; }
+        .dark-mode .dropdown-item { color: #eee !important; }
+        .dark-mode .dropdown-item:hover { background-color: #3d3d3d !important; }
+        body { transition: background-color 0.3s ease, color 0.3s ease; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" asp-controller="Home" asp-action="Index">
+                <i class="bi bi-gem me-2 display-6 text-warning"></i>
+                <span class="fw-bold">Artera Art Museum</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMain">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Index">Anasayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Index" asp-fragment="gallery">Eserler</a></li>
+
+                    @* DARK MODE *@
+                    <li class="nav-item px-lg-2">
+                        <button class="btn btn-link nav-link text-white shadow-none" id="darkModeToggle">
+                            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+                        </button>
+                    </li>
+
+                    @{
+                        var kullaniciAdi = HttpContextAccessor.HttpContext?.Session.GetString("KullaniciAdi");
+                        var kullaniciRolü = HttpContextAccessor.HttpContext?.Session.GetString("KullaniciRol");
+                    }
+
+                    @if (!string.IsNullOrEmpty(kullaniciAdi))
+                    {
+                        @if (kullaniciRolü == "Admin")
+                        {
+                            <li class="nav-item ms-lg-2">
+                                <a class="nav-link text-warning fw-bold" asp-controller="Admin" asp-action="Index">
+                                    <i class="bi bi-paint-bucket me-1"></i> Eser Yönetimi
+                                </a>
+                            </li>
+                            <li class="nav-item ms-lg-2">
+                                <a class="nav-link text-info fw-bold" asp-controller="Admin" asp-action="Index">
+                                    <i class="bi bi-people-fill me-1"></i> Sanatçı Yönetimi
+                                </a>
+                            </li>
+                        }
+
+                        <li class="nav-item dropdown ms-lg-3">
+                            <a class="btn btn-outline-light btn-sm dropdown-toggle shadow-sm" href="#" id="userDropdown" data-bs-toggle="dropdown">
+                                <i class="bi bi-person-circle me-1"></i> @kullaniciAdi
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+                                <li>
+                                    <a class="dropdown-item py-2" asp-controller="Account" asp-action="MyEvents">
+                                        <i class="bi bi-ticket-perforated me-2 text-primary"></i> Eğitimlerim & Biletlerim
+                                    </a>
+                                </li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li>
+                                    <a class="dropdown-item text-danger" asp-controller="Account" asp-action="Logout">
+                                        <i class="bi bi-box-arrow-right me-2"></i> Çıkış Yap
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item dropdown ms-lg-2">
+                            <a class="btn btn-outline-light btn-sm px-3 shadow-sm dropdown-toggle" href="#" id="loginDropdown" data-bs-toggle="dropdown">
+                                <i class="bi bi-box-arrow-in-right me-1"></i> Giriş Yap
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+                                <li>
+                                    <a class="dropdown-item py-2" asp-controller="Account" asp-action="Login" asp-route-tip="user">
+                                        <i class="bi bi-person me-2 text-primary"></i> Kullanıcı Girişi
+                                    </a>
+                                </li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li>
+                                    <a class="dropdown-item py-2" asp-controller="Account" asp-action="Login" asp-route-tip="admin">
+                                        <i class="bi bi-shield-lock me-2 text-danger"></i> Yönetici Girişi
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    }
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownContact" data-bs-toggle="dropdown">İletişim</a>
+                        <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+                            <li><a class="dropdown-item" href="mailto:info@arteraart.org"><i class="bi bi-envelope me-2"></i> info@arteraart.org</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-geo-alt me-2"></i> Beşiktaş, İstanbul</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="bg-dark text-white pt-5 pb-4 mt-5 border-top border-secondary">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mt-3">
+                    <h5 class="text-uppercase mb-4 text-warning">Artera Art Museum</h5>
+                    <p class="small">Dijital sanat platformu.</p>
+                    
+                    @* EKLENEN SOSYAL MEDYA BUTONLARI *@
+                    <div class="d-flex gap-3 mt-3 justify-content-center justify-content-md-start">
+                        <a href="https://www.facebook.com/Louvre" target="_blank" class="text-warning fs-5 text-decoration-none shadow-sm">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="https://x.com/metmuseum" target="_blank" class="text-warning fs-5 text-decoration-none shadow-sm">
+                            <i class="bi bi-twitter-x"></i>
+                        </a>
+                        <a href="https://www.instagram.com/britishmuseum" target="_blank" class="text-warning fs-5 text-decoration-none shadow-sm">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-3 mt-3">
+                    <h5 class="text-uppercase mb-4 text-warning">İletişim</h5>
+                    <p class="small"><i class="bi bi-geo-alt-fill me-2 text-danger"></i> Beşiktaş, İstanbul</p>
+                    <p class="small"><i class="bi bi-envelope-fill me-2 text-primary"></i> info@arteraart.org</p>
+                </div>
+
+                @* HARİTA ALANI *@
+                <div class="col-md-5 mt-3">
+                    <h5 class="text-uppercase mb-4 text-warning">Konumumuz</h5>
+                    <div class="rounded-3 overflow-hidden shadow-sm border border-secondary" style="height: 180px;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3008.9631620025!2d29.006129476569654!3d41.04795321695276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab7a249cc4f25%3A0xa65806f002213c5d!2zQmXFnmlrdGHFnywgS3VydHVsdcWfLCBCZcWfaWt0YcWfL8Swc3RhbmJ1bA!5e0!3m2!1str!2str!4v1704700000000!5m2!1str!2str" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="mb-4 mt-4 border-secondary">
+            <div class="text-center">
+                <p class="small mb-0 opacity-75">© @DateTime.Now.Year <strong class="text-warning">Artera Art Museum</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const modeToggle = document.getElementById('darkModeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const body = document.body;
+
+        if (localStorage.getItem('theme') === 'dark') {
+            body.classList.add('dark-mode');
+            themeIcon.classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
+        }
+
+        modeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            if (body.classList.contains('dark-mode')) {
+                themeIcon.classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                themeIcon.classList.replace('bi-sun-fill', 'bi-moon-stars-fill');
+                localStorage.setItem('theme', 'light');
+            }
+        });
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

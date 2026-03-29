@@ -1,0 +1,79 @@
+@model SanatGalerisi.Models.Sergi
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card shadow border-0">
+                <div class="card-header bg-info text-white">
+                    <h4 class="mb-0"><i class="fas fa-ticket-alt"></i> Yeni Sergi ve Bilet Tanımla</h4>
+                </div>
+                <div class="card-body p-4">
+                    @* ÖNEMLİ: Resim yüklemek için enctype="multipart/form-data" mutlaka olmalı *@
+                    <form asp-action="SergiEkle" method="post" enctype="multipart/form-data">
+                        @Html.AntiForgeryToken()
+
+                        <div class="row">
+                            @* Sergi Başlığı *@
+                            <div class="col-md-12 mb-3">
+                                <label class="form-label fw-bold">Sergi Başlığı</label>
+                                <input asp-for="Baslik" class="form-control" placeholder="Örn: Modern Zamanlar Karma Sergisi" required />
+                                <span asp-validation-for="Baslik" class="text-danger"></span>
+                            </div>
+
+                            @* Tarihler *@
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Başlangıç Tarihi</label>
+                                <input asp-for="BaslangicTarihi" type="date" class="form-control" required />
+                                <span asp-validation-for="BaslangicTarihi" class="text-danger"></span>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Bitiş Tarihi</label>
+                                <input asp-for="BitisTarihi" type="date" class="form-control" required />
+                                <span asp-validation-for="BitisTarihi" class="text-danger"></span>
+                            </div>
+
+                            @* Konum *@
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Konum / Salon Bilgisi</label>
+                                <input asp-for="Konum" class="form-control" placeholder="Örn: Galeri A Salonu" />
+                                <span asp-validation-for="Konum" class="text-danger"></span>
+                            </div>
+
+                            @* BİLET FİYATI (Açıklama yerine burası eklendi) *@
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Bilet Fiyatı</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light">₺</span>
+                                    <input asp-for="BiletFiyati" type="number" step="0.01" min="0" class="form-control" placeholder="0,00" required />
+                                </div>
+                                <span asp-validation-for="BiletFiyati" class="text-danger"></span>
+                                <small class="text-muted">Ödeme işlemleri için geçerli fiyattır.</small>
+                            </div>
+
+                            @* Sergi Afişi *@
+                            <div class="col-md-12 mb-3">
+                                <label class="form-label fw-bold">Sergi Afişi (Görsel)</label>
+                                <input type="file" name="SergiResmi" class="form-control" accept="image/*" />
+                                <small class="text-muted">En iyi sonuç için afiş formatında bir görsel seçin.</small>
+                            </div>
+
+                            @* Aktiflik Durumu *@
+                            <div class="col-md-12 mb-3">
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" asp-for="AktifMi" checked>
+                                    <label class="form-check-label fw-bold" for="AktifMi">Hemen Satışa ve Yayına Al</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 d-grid gap-2">
+                            <button type="submit" class="btn btn-info text-white fw-bold">Sergiyi Kaydet ve Listeye Dön</button>
+                            <a asp-action="Sergiler" class="btn btn-outline-secondary">Vazgeç</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
